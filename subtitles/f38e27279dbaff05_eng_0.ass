@@ -1,0 +1,432 @@
+[Script Info]
+Title: English (US)
+Original Script: Showgate  [http://www.crunchyroll.com/user/Showgate]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: No margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0000,0000,0018,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.31,Main,Sign,0000,0000,0000,,{\fnArial\fay-.09\shad0\b1\c&H725F60&\pos(302.769,153.077)\3c&HF1F7F1&}Kusanagi Detective Agency
+Dialogue: 0,0:00:00.00,0:00:03.31,Main,Sign,0000,0000,0000,,{\fnArial\fay-.09\shad0\bord0\fs18\b1\c&H725F60&\pos(176.615,262)}Contact us anytime
+Dialogue: 0,0:00:00.85,0:00:03.31,Main,Kusanagi,0000,0000,0000,,It's been a while, Sosuke.
+Dialogue: 0,0:00:03.60,0:00:08.61,Main,Sign,0000,0000,0000,,{\fad(440,700)\bord3\fnCourier New\an1\b1\shad0\fs16\pos(35.686,289.107)}#The{\c&HC4ED38&}Princess{\c&HFFFFFF&}andthe{\c&H8BCECF&}Father
+Dialogue: 0,0:00:03.74,0:00:06.41,Main - Top,Sosuke,0000,0000,0000,,It's nice to see you again, Chief.
+Dialogue: 0,0:00:07.02,0:00:09.06,Main - Top,Kusanagi,0000,0000,0000,,Since you've finally decided to come back,
+Dialogue: 0,0:00:09.06,0:00:11.61,Main - Top,Kusanagi,0000,0000,0000,,does this mean you're over\N your rebellious phase?
+Dialogue: 0,0:00:09.32,0:00:11.61,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(480,1)\c&H8BCECF&\pos(322.636,276.546)}Isao Kusanagi
+Dialogue: 0,0:00:09.32,0:00:11.61,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\fs20\shad0\bord0\an8\fad(480,1)\c&H8BCECF&\pos(538.685,212.322)}Detective,\NBusiness Owner
+Dialogue: 0,0:00:11.61,0:00:14.30,Main,Sosuke,0000,0000,0000,,I'm not actually coming back.
+Dialogue: 0,0:00:14.30,0:00:16.35,Main,Kusanagi,0000,0000,0000,,Aw, too bad.
+Dialogue: 0,0:00:17.85,0:00:21.70,Main,Kusanagi,0000,0000,0000,,So, is this the girl who's been\Nin your care, Sosuke?
+Dialogue: 0,0:00:21.70,0:00:22.50,Main,Sosuke,0000,0000,0000,,Yeah.
+Dialogue: 0,0:00:22.85,0:00:26.72,Main,Kusanagi,0000,0000,0000,,I remember Neya-kun telling \Nme she was blonde…
+Dialogue: 0,0:00:26.72,0:00:29.54,Main,Sosuke,0000,0000,0000,,Her hair makes her stand out too much,\Nso I had her dye it.
+Dialogue: 0,0:00:29.98,0:00:31.15,Main,Kusanagi,0000,0000,0000,,I see.
+Dialogue: 0,0:00:32.50,0:00:35.92,Main,Sara,0000,0000,0000,,Ooh! It's so cushy!
+Dialogue: 0,0:00:35.92,0:00:39.08,Main,Sara,0000,0000,0000,,It's nothing like our sofa back home!
+Dialogue: 0,0:00:39.08,0:00:40.37,Main,Kusanagi,0000,0000,0000,,I bet not!
+Dialogue: 0,0:00:40.37,0:00:42.89,Main,Kusanagi,0000,0000,0000,,Now, what did you want to talk about?
+Dialogue: 0,0:00:42.89,0:00:44.89,Main,Sosuke,0000,0000,0000,,Her name is Sara.
+Dialogue: 0,0:00:45.25,0:00:47.96,Main,Kusanagi,0000,0000,0000,,I understand she's been through a lot.
+Dialogue: 0,0:00:47.96,0:00:51.79,Main,Kusanagi,0000,0000,0000,,I hear she was supposed to be doing\Na homestay with a friend of yours,
+Dialogue: 0,0:00:51.79,0:00:55.58,Main,Kusanagi,0000,0000,0000,,but their place went up in flames.\NDid I get all that right?
+Dialogue: 0,0:00:55.58,0:00:58.48,Main,Sosuke,0000,0000,0000,,As you've clearly deduced,\N no, I'm not actually
+Dialogue: 0,0:00:58.48,0:01:01.82,Main,Sosuke,0000,0000,0000,,taking care of her because \Na friend's place burned down.
+Dialogue: 0,0:01:02.14,0:01:03.70,Main,Kusanagi,0000,0000,0000,,I didn't think so.
+Dialogue: 0,0:01:03.70,0:01:07.21,Main,Kusanagi,0000,0000,0000,,If one of your old pals' houses\N had burned down,
+Dialogue: 0,0:01:07.21,0:01:10.27,Main,Kusanagi,0000,0000,0000,,there's no way I wouldn't have heard about it.
+Dialogue: 0,0:01:11.30,0:01:12.86,Main,Kusanagi,0000,0000,0000,,So, what's the real story?
+Dialogue: 0,0:01:15.60,0:01:20.36,Main - Top,Sosuke,0000,0000,0000,,Sara's my daughter. Meaning... \Nshe's also your granddaughter.
+Dialogue: 0,0:01:18.39,0:01:20.35,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\c&H1ED9D2&\pos(320.636,276.546)}Father
+Dialogue: 0,0:01:20.35,0:01:21.81,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\c&H8BCECF&\pos(320.636,276.546)}Grandfather
+Dialogue: 0,0:01:21.81,0:01:25.98,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\c&HCFFF10&\pos(320.636,276.546)}Granddaughter
+Dialogue: 0,0:01:22.27,0:01:25.10,Main - Top,Sara,0000,0000,0000,,It's a pleasure to meet you, Grandpa!
+Dialogue: 0,0:02:56.69,0:02:58.73,Main,Isao,0000,0000,0000,,Wait, she's {\i1}your{\i0} daughter?
+Dialogue: 0,0:02:58.73,0:03:01.00,Main,Isao,0000,0000,0000,,S-So she's my granddaughter? What?
+Dialogue: 0,0:03:01.00,0:03:01.59,Main,Sosuke,0000,0000,0000,,Yeah.
+Dialogue: 0,0:03:01.59,0:03:02.71,Main,Sara,0000,0000,0000,,Grandpa!
+Dialogue: 0,0:03:03.40,0:03:05.06,Main,Isao,0000,0000,0000,,What's the meaning of this?
+Dialogue: 0,0:03:05.41,0:03:07.74,Main,Sosuke,0000,0000,0000,,Her name is Sara.
+Dialogue: 0,0:03:07.74,0:03:10.80,Main,Sosuke,0000,0000,0000,,She was conceived when I was in high school
+Dialogue: 0,0:03:10.80,0:03:14.29,Main,Sosuke,0000,0000,0000,,and things went too far one night \Nwith a certain older woman.
+Dialogue: 0,0:03:14.97,0:03:18.85,Main,Sosuke,0000,0000,0000,,Her mother suddenly showed \Nup about a month ago,
+Dialogue: 0,0:03:18.85,0:03:21.25,Main,Sosuke,0000,0000,0000,,left Sara with me, and disappeared.
+Dialogue: 0,0:03:23.69,0:03:27.64,Main,Sosuke,0000,0000,0000,,She apparently has a grave \Nillness and no other family,
+Dialogue: 0,0:03:27.64,0:03:30.35,Main,Sosuke,0000,0000,0000,,so I'm the only one she can entrust Sara to.
+Dialogue: 0,0:03:32.09,0:03:35.09,Main,Sosuke,0000,0000,0000,,That's why she's living with me now.
+Dialogue: 0,0:03:38.28,0:03:44.04,Main,Sosuke,0000,0000,0000,,But Sara's mother didn't want people \Nto know that her father was a minor,
+Dialogue: 0,0:03:44.04,0:03:46.62,Main,Sosuke,0000,0000,0000,,so she never registered Sara's birth.
+Dialogue: 0,0:03:47.08,0:03:50.82,Main,Sosuke,0000,0000,0000,,That's why she has no family register\Nand hasn't been able to go to school.
+Dialogue: 0,0:03:51.37,0:03:54.61,Main,Sosuke,0000,0000,0000,,In order to put Sara in my \Nfamily register as my daughter,
+Dialogue: 0,0:03:54.61,0:03:56.66,Main,Sosuke,0000,0000,0000,,I need to get her a birth certificate.
+Dialogue: 0,0:03:56.66,0:03:59.81,Main,Sosuke,0000,0000,0000,,I was hoping you'd be able \Nto help me out.
+Dialogue: 0,0:03:59.81,0:04:01.66,Main,Sara,0000,0000,0000,,Pretty please, Grandpa.
+Dialogue: 0,0:04:05.59,0:04:09.42,Main,Kusanagi,0000,0000,0000,,I can introduce you to someone \Nwho can do that for you.
+Dialogue: 0,0:04:10.52,0:04:15.11,Main,Kusanagi,0000,0000,0000,,I can even find you a recently deceased\Nwoman who died alone of illness.
+Dialogue: 0,0:04:15.11,0:04:17.90,Main,Kusanagi,0000,0000,0000,,Shall I also introduce you to someone
+Dialogue: 0,0:04:17.90,0:04:20.67,Main,Kusanagi,0000,0000,0000,,who might accidentally fumble some documents?
+Dialogue: 0,0:04:21.42,0:04:22.68,Main,Sosuke,0000,0000,0000,,If you would.
+Dialogue: 0,0:04:24.52,0:04:25.87,Main,Kusanagi,0000,0000,0000,,However, Sosuke...
+Dialogue: 0,0:04:26.14,0:04:30.58,Main,Kusanagi,0000,0000,0000,,As I'm sure you're aware,\N this is absolutely a crime.
+Dialogue: 0,0:04:30.58,0:04:32.83,Main,Kusanagi,0000,0000,0000,,Would the kind of justice-bound\N great detective
+Dialogue: 0,0:04:32.83,0:04:36.06,Main,Kusanagi,0000,0000,0000,,that you strive to be really\N stand for such a thing?
+Dialogue: 0,0:04:38.16,0:04:40.81,Main,Sosuke,0000,0000,0000,,I still need to ask you to do this for me.
+Dialogue: 0,0:04:42.34,0:04:47.00,Main,Kusanagi,0000,0000,0000,,To tell you the truth, I had Neya-kun look\Ninto her as soon as she told me.
+Dialogue: 0,0:04:47.29,0:04:48.21,Main,Sosuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:48.72,0:04:53.81,Main,Kusanagi,0000,0000,0000,,I managed to find out that on the night\N of October 4th, you and the girl
+Dialogue: 0,0:04:53.31,0:04:58.36,Main,Sign,0000,0000,0000,,{\fad(1,280)\fnArial\fs10\shad0\c&H9EB391&\3c&H196529&\b1\move(591.384,196.154,579.076,196.154)}Gifu
+Dialogue: 0,0:04:53.81,0:04:56.02,Main,Kusanagi,0000,0000,0000,,just so happened to take a taxi
+Dialogue: 0,0:04:56.02,0:04:58.64,Main,Kusanagi,0000,0000,0000,,right after an explosion at a nearby park.
+Dialogue: 0,0:04:58.94,0:05:02.97,Main,Kusanagi,0000,0000,0000,,But I've got nothing before that.
+Dialogue: 0,0:05:02.97,0:05:06.69,Main,Kusanagi,0000,0000,0000,,There aren't any missing children \Nreports matching her description.
+Dialogue: 0,0:05:06.69,0:05:11.21,Main - Top,Kusanagi,0000,0000,0000,,It's almost like she appeared out of thin air.
+Dialogue: 0,0:05:07.98,0:05:12.46,Main - Italics,Sosuke,0000,0000,0000,,He's basically sniffed out everything, \Nright down to Sara appearing...
+Dialogue: 0,0:05:13.58,0:05:16.03,Main,Kusanagi,0000,0000,0000,,Just who are you, Sara-chan?
+Dialogue: 0,0:05:16.44,0:05:20.21,Main,Kusanagi,0000,0000,0000,,And Sosuke, why are you doing \Nall of this for this girl?
+Dialogue: 0,0:05:20.88,0:05:25.24,Main,Sara,0000,0000,0000,,I'm from another world,\N and I'm here because reasons.
+Dialogue: 0,0:05:25.24,0:05:26.35,Main,Sosuke,0000,0000,0000,,H-Hey, wait!
+Dialogue: 0,0:05:26.35,0:05:31.10,Main,Sara,0000,0000,0000,,The reason Sosuke is helping me is simply \Nbecause he's extremely kind.
+Dialogue: 0,0:05:31.40,0:05:34.80,Main,Sara,0000,0000,0000,,As his father, I'm sure \Nyou know that very well.
+Dialogue: 0,0:05:36.07,0:05:40.40,Main,Kusanagi,0000,0000,0000,,So we've got ourselves an otherworlder. \NNo wonder I couldn't track you down.
+Dialogue: 0,0:05:40.40,0:05:42.02,Main,Sosuke,0000,0000,0000,,Wait. You actually believe her?
+Dialogue: 0,0:05:42.36,0:05:45.82,Main,Kusanagi,0000,0000,0000,,Like it or not, your old man's \Nthe best detective in Gifu.
+Dialogue: 0,0:05:45.82,0:05:47.86,Main,Kusanagi,0000,0000,0000,,I'm an expert at seeing through lies.
+Dialogue: 0,0:05:48.24,0:05:49.86,Main,Kusanagi,0000,0000,0000,,If what she just said isn't true,
+Dialogue: 0,0:05:49.86,0:05:51.53,Main,Kusanagi,0000,0000,0000,,she's either a very talented actress
+Dialogue: 0,0:05:51.53,0:05:55.78,Main,Kusanagi,0000,0000,0000,,or a very unfortunate soul who actually \Nbelieves she's from another world.
+Dialogue: 0,0:05:55.78,0:05:56.33,Main,Sara,0000,0000,0000,,Hmm.
+Dialogue: 0,0:05:56.61,0:05:58.77,Main,Sosuke,0000,0000,0000,,So you're really going to help us out?
+Dialogue: 0,0:05:58.77,0:06:02.43,Main,Kusanagi,0000,0000,0000,,If my son is earnestly asking for help\Nin his rebellious phase,
+Dialogue: 0,0:06:02.43,0:06:04.31,Main,Kusanagi,0000,0000,0000,,how can I refuse?
+Dialogue: 0,0:06:04.63,0:06:07.05,Main,Kusanagi,0000,0000,0000,,However, I have one condition.
+Dialogue: 0,0:06:07.05,0:06:07.85,Main,Sosuke,0000,0000,0000,,You mean money?
+Dialogue: 0,0:06:07.85,0:06:08.50,Main,Kusanagi,0000,0000,0000,,No.
+Dialogue: 0,0:06:08.50,0:06:12.72,Main,Kusanagi,0000,0000,0000,,From now on, you'll address me \Nas "Dad" rather than "Chief."
+Dialogue: 0,0:06:12.72,0:06:13.90,Main,Sosuke,0000,0000,0000,,Uh...
+Dialogue: 0,0:06:13.90,0:06:16.12,Main,Kusanagi,0000,0000,0000,,Go on. Say it, Sosuke.
+Dialogue: 0,0:06:16.12,0:06:18.75,Main,Kusanagi,0000,0000,0000,,Say, "Please, Dad!"
+Dialogue: 0,0:06:19.91,0:06:21.69,Main,Kusanagi,0000,0000,0000,,Oh? What was that?
+Dialogue: 0,0:06:21.69,0:06:23.54,Main,Kusanagi,0000,0000,0000,,I can't hear you. Huh? What?
+Dialogue: 0,0:06:21.98,0:06:25.27,Main - Top,Sosuke,0000,0000,0000,,P-P-Please...
+Dialogue: 0,0:06:25.27,0:06:27.26,Main,Sosuke,0000,0000,0000,,D-D...
+Dialogue: 0,0:06:27.65,0:06:29.70,Main,Sosuke,0000,0000,0000,,Dad...
+Dialogue: 0,0:06:29.70,0:06:32.13,Main,Kusanagi,0000,0000,0000,,Good! Leave this to your dear ol' pops!
+Dialogue: 0,0:06:33.13,0:06:34.04,Main,Sara,0000,0000,0000,,Indeed!
+Dialogue: 0,0:06:34.63,0:06:37.38,Main,Sara,0000,0000,0000,,I will be counting on you, Grandpa.
+Dialogue: 0,0:06:37.38,0:06:39.96,Main,Kusanagi,0000,0000,0000,,You seem to be taking all \Nof this extremely well.
+Dialogue: 0,0:06:40.71,0:06:43.55,Main,Sara,0000,0000,0000,,What a nice, understanding father.
+Dialogue: 0,0:06:43.55,0:06:45.85,Main,Sara,0000,0000,0000,,He clearly loves you very much.
+Dialogue: 0,0:06:45.85,0:06:48.02,Main,Sosuke,0000,0000,0000,,That's exactly why I didn't \Nwant to rely on him.
+Dialogue: 0,0:06:48.02,0:06:49.13,Main,Sara,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:06:49.74,0:06:54.85,Main,Sosuke,0000,0000,0000,,I'm sure that, deep down, \Nhe really does love me.
+Dialogue: 0,0:06:55.44,0:06:57.09,Main,Sosuke,0000,0000,0000,,He has those emotions...
+Dialogue: 0,0:06:57.10,0:07:02.19,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\fs18\shad0\an6\3c&HC9D0D1&\c&H161C1D&\u1}Work Order{\u0}\N\N[Basic Policies]\N-Lure the target into infidelity\N-Take photographic evidence
+Dialogue: 0,0:06:57.82,0:07:02.18,Main,Sosuke,0000,0000,0000,,So I have no idea how he's able to tear \Nother families and couples apart
+Dialogue: 0,0:07:02.58,0:07:04.60,Main,Sosuke,0000,0000,0000,,without even a second thought.
+Dialogue: 0,0:07:04.91,0:07:08.81,Main,Sara,0000,0000,0000,,I see. You must have also \Nbeen through a lot.
+Dialogue: 0,0:07:10.87,0:07:12.89,Main,Sosuke,0000,0000,0000,,Not as much as you.
+Dialogue: 0,0:07:15.34,0:07:17.84,Main,Neya,0000,0000,0000,,I've completed my report to Aisaki-sensei.
+Dialogue: 0,0:07:18.20,0:07:21.04,Main,Neya,0000,0000,0000,,She said no further investigation\N is required for this case.
+Dialogue: 0,0:07:21.04,0:07:23.55,Main,Kusanagi,0000,0000,0000,,I see. Good work.
+Dialogue: 0,0:07:23.55,0:07:26.16,Main,Neya,0000,0000,0000,,Chief, you seem rather happy.
+Dialogue: 0,0:07:26.16,0:07:28.93,Main,Kusanagi,0000,0000,0000,,Ah, Sosuke just dropped by.
+Dialogue: 0,0:07:28.93,0:07:32.21,Main,Neya,0000,0000,0000,,What?! Senpai was here? What did he need?
+Dialogue: 0,0:07:32.21,0:07:34.47,Main,Kusanagi,0000,0000,0000,,I'm gonna get myself a grandchild.
+Dialogue: 0,0:07:34.47,0:07:35.42,Main,Neya,0000,0000,0000,,What?
+Dialogue: 0,0:07:35.75,0:07:38.12,Main,Neya,0000,0000,0000,,Er, could you explain that part?
+Dialogue: 0,0:07:38.12,0:07:41.26,Main,Kusanagi,0000,0000,0000,,Remember that kid Sosuke's looking after?
+Dialogue: 0,0:07:41.26,0:07:43.45,Main,Neya,0000,0000,0000,,Oh, yes. You mean Sara-chan.
+Dialogue: 0,0:07:43.45,0:07:45.75,Main,Kusanagi,0000,0000,0000,,She's going to become Sosuke's daughter.
+Dialogue: 0,0:07:45.75,0:07:48.00,Main,Kusanagi,0000,0000,0000,,Which means she'll be my granddaughter.
+Dialogue: 0,0:07:48.00,0:07:53.65,Main,Neya,0000,0000,0000,,Um... Wait, so Sosuke-senpai is going \Nto adopt Sara-chan as a foster daughter?
+Dialogue: 0,0:07:53.65,0:07:55.72,Main,Kusanagi,0000,0000,0000,,Not a foster daughter. His biological one.
+Dialogue: 0,0:07:55.72,0:07:56.79,Main,Neya,0000,0000,0000,,What?
+Dialogue: 0,0:07:57.95,0:08:03.53,Main,Kusanagi,0000,0000,0000,,So, yeah, we'll be issuing her a birth \Ncertificate as Sosuke's own daughter.
+Dialogue: 0,0:08:03.53,0:08:06.47,Main,Neya,0000,0000,0000,,You actually believe their story, Chief?
+Dialogue: 0,0:08:06.47,0:08:07.94,Main,Kusanagi,0000,0000,0000,,Of course I do.
+Dialogue: 0,0:08:07.94,0:08:09.85,Main,Neya,0000,0000,0000,,Sara-chan's blonde, though.
+Dialogue: 0,0:08:09.85,0:08:13.04,Main,Kusanagi,0000,0000,0000,,When she came here, \Nshe had black hair and eyes.
+Dialogue: 0,0:08:13.04,0:08:15.69,Main,Kusanagi,0000,0000,0000,,She was probably just a bottle blonde.
+Dialogue: 0,0:08:15.69,0:08:17.39,Main,Neya,0000,0000,0000,,Are you being serious right now?
+Dialogue: 0,0:08:17.39,0:08:18.32,Main,Kusanagi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:08:18.32,0:08:23.28,Main,Kusanagi,0000,0000,0000,,Since she's my granddaughter, I can tell \Nthat she looks a little like my ex-wife.
+Dialogue: 0,0:08:25.80,0:08:27.50,Main,Kusanagi,0000,0000,0000,,What a great day!
+Dialogue: 0,0:08:27.50,0:08:31.26,Main,Kusanagi,0000,0000,0000,,I mean, my rebellious son came \Nto introduce my granddaughter to me.
+Dialogue: 0,0:08:31.26,0:08:33.31,Main,Kusanagi,0000,0000,0000,,I couldn't be happier!
+Dialogue: 0,0:08:33.31,0:08:37.56,Main - Italics,Neya,0000,0000,0000,,Wh-What a doting parent. No, you're \Nactually just stupid! And conniving!
+Dialogue: 0,0:08:38.38,0:08:42.21,Main - Italics,Neya,0000,0000,0000,,If Sara-chan's going \Nto become Senpai's daughter...
+Dialogue: 0,0:08:47.83,0:08:53.05,Main - Italics,Neya,0000,0000,0000,,Then if I marry Senpai, I'll automatically \Nbecome Sara-chan's mother...
+Dialogue: 0,0:08:53.05,0:08:55.92,Main,Sara,0000,0000,0000,,I look forward to our time together, Mom.
+Dialogue: 0,0:08:56.89,0:08:58.03,Main - Italics,Neya,0000,0000,0000,,What?!
+Dialogue: 0,0:08:58.03,0:09:02.22,Main - Italics,Neya,0000,0000,0000,,Wh-What am I supposed to do?!
+Dialogue: 0,0:09:04.95,0:09:07.26,Main - Top,Sara,0000,0000,0000,,Now, let us begin.
+Dialogue: 0,0:09:05.02,0:09:09.32,Main,Sign,0000,0000,0000,,{\fad(440,700)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(605.686,289.107)}#The{\c&HC4ED38&}Princess{\c&HFFFFFF&}andHer{\c&H8577DE&}Friend
+Dialogue: 0,0:09:07.26,0:09:10.23,Main - Top,Yuna,0000,0000,0000,,I-I've never done anything like this before.
+Dialogue: 0,0:09:10.23,0:09:13.19,Main,Sara,0000,0000,0000,,Fear not! It is my first time as well.
+Dialogue: 0,0:09:13.19,0:09:14.71,Main,Sara,0000,0000,0000,,Let us just enjoy ourselves.
+Dialogue: 0,0:09:14.98,0:09:16.90,Main,Yuna,0000,0000,0000,,You say that, but...
+Dialogue: 0,0:09:17.15,0:09:18.31,Main,Sara,0000,0000,0000,,It'll be fine.
+Dialogue: 0,0:09:18.65,0:09:20.81,Main,Sara,0000,0000,0000,,I know how to be subtle.
+Dialogue: 0,0:09:20.81,0:09:23.58,Main,Sara,0000,0000,0000,,We're going to watch some\N{\i1}Romance of the Three Kingdoms{\i0} movies
+Dialogue: 0,0:09:23.58,0:09:24.83,Main,Sara,0000,0000,0000,,for our first sleepover!
+Dialogue: 0,0:09:24.83,0:09:28.32,Main,Sara,0000,0000,0000,,Even if a film you recommend is utter crap,
+Dialogue: 0,0:09:25.75,0:09:33.67,Main,Sign,0000,0000,0000,,{\fad(390,1)\fnTimes New Roman\shad0\b1\fs16\move(504.615,210,480.615,193.385,5020,5230)\frz356.9\frx342\fry12\c&H83736B&\t(5020,5230,\fs12)}Like a {\c&H0E0802&\3c&H857474&}Sword
+Dialogue: 0,0:09:28.32,0:09:30.83,Main,Sara,0000,0000,0000,,I promise I shan't say so out loud.
+Dialogue: 0,0:09:30.83,0:09:33.66,Main,Yuna,0000,0000,0000,,Nothing you just said suggests \Nsubtlety whatsoever!
+Dialogue: 0,0:09:33.92,0:09:36.59,Main,Yuna,0000,0000,0000,,Well, whatever. Let's just get started.
+Dialogue: 0,0:09:36.59,0:09:38.62,Main,Yuna,0000,0000,0000,,I'll punch you if you say it's crap, though.
+Dialogue: 0,0:09:38.97,0:09:41.50,Main,Sara,0000,0000,0000,,My goodness, how frightening!
+Dialogue: 0,0:09:45.39,0:09:54.28,Main,Sign,0000,0000,0000,,{\fad(440,1)\fnTimes New Roman\b1\an8\c&H0B1B1A&\3c&H3A477E&\4c&H6F9DAC&}Wei
+Dialogue: 0,0:09:46.14,0:09:48.32,Main - Italics,Narrator,0000,0000,0000,,At the end of the later Han Dynasty,
+Dialogue: 0,0:09:48.32,0:09:53.07,Main - Italics,Narrator,0000,0000,0000,,the world was in chaos\Nas the endless days of war wore on.
+Dialogue: 0,0:09:56.15,0:10:06.12,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs14\shad0\blur2\pos(323,314.923)\3c&H3C3C3C&}The audio has been removed for copyright reasons.
+Dialogue: 0,0:10:30.14,0:10:32.21,Main,Sara,0000,0000,0000,,That was so good!
+Dialogue: 0,0:10:32.21,0:10:33.23,Main,Yuna,0000,0000,0000,,I told you.
+Dialogue: 0,0:10:33.57,0:10:36.35,Main,Sara,0000,0000,0000,,To think that Liu Bei's \Ngrandson would reestablish
+Dialogue: 0,0:10:36.35,0:10:39.47,Main,Sara,0000,0000,0000,,the Han Dynasty along with Liu Bei himself.
+Dialogue: 0,0:10:39.47,0:10:44.58,Main,Sara,0000,0000,0000,,Going back into the past to change \Nhistory is such a new and unique idea!
+Dialogue: 0,0:10:44.58,0:10:49.11,Main,Yuna,0000,0000,0000,,Uh, you think so? As a trope, \NI think it's pretty common...
+Dialogue: 0,0:10:49.11,0:10:50.77,Main,Sara,0000,0000,0000,,If I could go back in time,
+Dialogue: 0,0:10:50.77,0:10:52.58,Main,Sara,0000,0000,0000,,I'd work with Nobunaga-sama to take over...
+Dialogue: 0,0:10:52.58,0:10:52.98,Main,Yuna,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:52.98,0:10:54.81,Main,Sara,0000,0000,0000,,Er, it's nothing.
+Dialogue: 0,0:10:57.65,0:10:59.42,Main,Sara,0000,0000,0000,,By the way, Yuna,
+Dialogue: 0,0:10:59.42,0:11:02.63,Main,Sara,0000,0000,0000,,I might end up going to school.
+Dialogue: 0,0:11:02.63,0:11:05.35,Main,Yuna,0000,0000,0000,,What? Wait, I thought you \Nalready skipped a few grades
+Dialogue: 0,0:11:05.35,0:11:07.41,Main,Yuna,0000,0000,0000,,and graduated high school \Nin another country.
+Dialogue: 0,0:11:07.41,0:11:12.41,Main,Sara,0000,0000,0000,,Well, since I'm in Japan, I thought it \Nwouldn't hurt to go to school here, too.
+Dialogue: 0,0:11:12.41,0:11:16.85,Main,Yuna,0000,0000,0000,,I see. If you're commuting from your house, \NI'm guessing it'll be Sawara Middle School?
+Dialogue: 0,0:11:16.85,0:11:18.36,Main,Sara,0000,0000,0000,,Probably so.
+Dialogue: 0,0:11:18.63,0:11:23.32,Main,Yuna,0000,0000,0000,,Huh. If you're gonna go to Sawara,\N maybe I will too.
+Dialogue: 0,0:11:23.32,0:11:27.16,Main,Sara,0000,0000,0000,,You'd transfer schools just for me?\N I'm sorry, but your love is a bit much.
+Dialogue: 0,0:11:27.16,0:11:29.71,Main,Yuna,0000,0000,0000,,I-It's not love!
+Dialogue: 0,0:11:29.71,0:11:33.12,Main,Yuna,0000,0000,0000,,I've been thinking about switching\N schools for a while now.
+Dialogue: 0,0:11:33.37,0:11:36.10,Main,Sara,0000,0000,0000,,Has the bullying not been resolved?
+Dialogue: 0,0:11:36.34,0:11:40.58,Main,Yuna,0000,0000,0000,,It has, but I've been singled out ever since.
+Dialogue: 0,0:11:40.58,0:11:45.30,Main,Yuna,0000,0000,0000,,They're saying my family's ungrateful for suing\Nthe people who saved us for a bit of cash.
+Dialogue: 0,0:11:45.91,0:11:48.07,Main,Yuna,0000,0000,0000,,We didn't even sue anyone...
+Dialogue: 0,0:11:48.07,0:11:52.38,Main,Yuna,0000,0000,0000,,And the only money we received\Nwas for the legal fees and the detective.
+Dialogue: 0,0:11:52.38,0:11:54.88,Main,Sara,0000,0000,0000,,I guess things have been difficult.
+Dialogue: 0,0:11:52.39,0:12:01.24,Main,Sign,0000,0000,0000,,{\an4\fnArial\fs8\shad0\3c&HE3ECED&\c&H2B2927&}Dear Yuna,\N\NWelcome home. I'm going to be late getting back again tonight,\Nso warm up some curry for the both of you.\NYou can also use whatever else you need to around the house,\Nso have a wonderful time with Sara-chan.\N\NLove,\NMom
+Dialogue: 0,0:11:54.88,0:11:58.39,Main,Yuna,0000,0000,0000,,That's why I figured it might \Nbe a good idea to transfer.
+Dialogue: 0,0:11:58.39,0:12:00.93,Main,Yuna,0000,0000,0000,,Going to public school\Nwill be easier on my mom, too.
+Dialogue: 0,0:12:01.23,0:12:06.31,Main,Yuna,0000,0000,0000,,We moved here after my dad died,\Nso we don't really know anyone...
+Dialogue: 0,0:12:06.74,0:12:08.71,Main,Yuna,0000,0000,0000,,But I think I'll be okay if you're there.
+Dialogue: 0,0:12:09.00,0:12:12.92,Main,Sara,0000,0000,0000,,Then I guess we'll both only \Nhave one friend at school.
+Dialogue: 0,0:12:12.92,0:12:16.28,Main,Yuna,0000,0000,0000,,Yeah. But you're super outgoing,
+Dialogue: 0,0:12:16.28,0:12:20.78,Main,Yuna,0000,0000,0000,,so once you start, I'm sure you'll \Nmake tons of friends in no time.
+Dialogue: 0,0:12:20.78,0:12:22.10,Main,Sara,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:12:22.10,0:12:26.24,Main,Sara,0000,0000,0000,,I didn't have a single close friend \Nback in my homeland either.
+Dialogue: 0,0:12:28.00,0:12:33.43,Main,Sara,0000,0000,0000,,You are my first friend, Yuna. That will \Nnot change even if we go to school.
+Dialogue: 0,0:12:33.43,0:12:35.87,Main,Yuna,0000,0000,0000,,I see. Thank goodness.
+Dialogue: 0,0:12:36.39,0:12:40.68,Main,Yuna,0000,0000,0000,,In that case, I'm looking forward \Nto going to school together!
+Dialogue: 0,0:12:40.68,0:12:41.85,Main,Sara,0000,0000,0000,,As am I.
+Dialogue: 0,0:12:42.58,0:12:44.62,Main,Yuna,0000,0000,0000,,You ready for the next movie?
+Dialogue: 0,0:12:44.62,0:12:45.56,Main,Sara,0000,0000,0000,,Indeed.
+Dialogue: 0,0:12:55.56,0:12:57.44,Main,Puriketsu,0000,0000,0000,,Wh-Why grasshoppers?
+Dialogue: 0,0:12:58.50,0:13:02.30,Main,Sign,0000,0000,0000,,{\fad(440,1)\bord3\fnCourier New\an1\b1\shad0\fs16\pos(35.686,289.107)}#LittleMiss{\c&HCF6E94&}ReligiousLeader{\c&HFFFFFF&}Eats{\c&H73D740&}Grasshoppers
+Dialogue: 0,0:13:02.66,0:13:04.88,Main,Noa,0000,0000,0000,,Well, during lunch today...
+Dialogue: 0,0:13:05.53,0:13:08.34,Flashback,Noa,0000,0000,0000,,Livia-sama, is something the matter?
+Dialogue: 0,0:13:08.34,0:13:11.06,Flashback,Livia,0000,0000,0000,,Is this shrimp tempura?
+Dialogue: 0,0:13:11.06,0:13:12.64,Flashback,Noa,0000,0000,0000,,Why, yes, it is.
+Dialogue: 0,0:13:12.64,0:13:14.08,Flashback,Livia,0000,0000,0000,,I see...
+Dialogue: 0,0:13:14.08,0:13:17.43,Flashback,Noa,0000,0000,0000,,Oh no! Do you have a shrimp allergy?
+Dialogue: 0,0:13:17.43,0:13:19.84,Flashback,Noa,0000,0000,0000,,I'm terribly sorry I didn't ask beforehand.
+Dialogue: 0,0:13:19.84,0:13:23.44,Flashback,Noa,0000,0000,0000,,N-No! It's not that!\N I've never eaten them before.
+Dialogue: 0,0:13:23.44,0:13:24.27,Flashback,Noa,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:25.20,0:13:28.73,Flashback,Livia,0000,0000,0000,,People consume shrimp\N in my homeland as well, but...
+Dialogue: 0,0:13:29.00,0:13:31.91,Flashback,Livia,0000,0000,0000,,I could just never get over how they look.
+Dialogue: 0,0:13:31.91,0:13:34.98,Flashback,Noa,0000,0000,0000,,I see. That is rather common.
+Dialogue: 0,0:13:34.98,0:13:36.41,Flashback,Noa,0000,0000,0000,,Allow me to get you a new dish.
+Dialogue: 0,0:13:36.41,0:13:38.54,Flashback,Livia,0000,0000,0000,,No, this is fine! I will eat it.
+Dialogue: 0,0:13:38.54,0:13:40.22,Flashback,Noa,0000,0000,0000,,But you don't care for it, right?
+Dialogue: 0,0:13:40.22,0:13:42.44,Flashback,Livia,0000,0000,0000,,The old me didn't.
+Dialogue: 0,0:13:42.44,0:13:45.79,Flashback,Livia,0000,0000,0000,,But now I can even eat grasshoppers!
+Dialogue: 0,0:13:45.79,0:13:47.13,Flashback,Noa,0000,0000,0000,,Grasshoppers?!
+Dialogue: 0,0:13:47.13,0:13:49.25,Flashback,Livia,0000,0000,0000,,Now, let us eat.
+Dialogue: 0,0:13:54.24,0:13:56.18,Flashback,Livia,0000,0000,0000,,Well, this is...
+Dialogue: 0,0:13:56.18,0:13:57.17,Flashback,Noa,0000,0000,0000,,It's what?
+Dialogue: 0,0:13:57.86,0:14:00.34,Flashback,Livia,0000,0000,0000,,Very similar to grasshoppers\N and quite tasty!
+Dialogue: 0,0:14:01.05,0:14:04.69,Flashback,Noa,0000,0000,0000,,I've heard people say that \Ngrasshoppers taste like shrimp...
+Dialogue: 0,0:14:04.98,0:14:09.65,Flashback,Noa,0000,0000,0000,,But you may be the first in history to say\N that shrimp tastes like grasshoppers.
+Dialogue: 0,0:14:09.65,0:14:12.00,Flashback - Italics,Noa,0000,0000,0000,,Praise be our savior!
+Dialogue: 0,0:14:12.45,0:14:14.82,Flashback,Noa,0000,0000,0000,,Are grasshoppers that delicious?
+Dialogue: 0,0:14:14.82,0:14:19.81,Flashback,Livia,0000,0000,0000,,Yes. The texture is rather different from \Nshrimp, but they have a similar flavor.
+Dialogue: 0,0:14:19.81,0:14:22.82,Flashback,Noa,0000,0000,0000,,I see. You've gotten me curious about them.
+Dialogue: 0,0:14:23.33,0:14:26.91,Flashback,Livia,0000,0000,0000,,In that case, would you like \Nto try some grasshoppers, Noa-dono?
+Dialogue: 0,0:14:26.91,0:14:28.06,Flashback,Noa,0000,0000,0000,,Huh?!
+Dialogue: 0,0:14:28.06,0:14:30.77,Flashback,Livia,0000,0000,0000,,Puriketsu-dono is coming over tonight, too.
+Dialogue: 0,0:14:30.77,0:14:35.23,Flashback,Livia,0000,0000,0000,,Since you two have done so much for me, \NI'd be happy to treat you!
+Dialogue: 0,0:14:36.64,0:14:38.68,Main,Noa,0000,0000,0000,,And here we are.
+Dialogue: 0,0:14:39.83,0:14:43.48,Main,Puriketsu,0000,0000,0000,,We're supposed to be deciding on\Nour band name tonight, but...
+Dialogue: 0,0:14:43.48,0:14:44.42,Main,Puriketsu,0000,0000,0000,,I think I'll go—
+Dialogue: 0,0:14:45.35,0:14:50.62,Main - Italics,Noa,0000,0000,0000,,Ah, Livia-sama is preparing \Na homemade meal for me!
+Dialogue: 0,0:14:50.91,0:14:52.91,Main - Italics,Noa,0000,0000,0000,,I couldn't be happier!
+Dialogue: 0,0:14:52.91,0:14:54.62,Main - Italics,Noa,0000,0000,0000,,But grasshoppers?!
+Dialogue: 0,0:14:55.02,0:14:57.83,Main,Livia,0000,0000,0000,,Now, please help yourselves, you two!
+Dialogue: 0,0:14:57.83,0:15:00.62,Main,Noa,0000,0000,0000,,Yes. Th-Thank you for this meal.
+Dialogue: 0,0:15:00.62,0:15:02.53,Main,Puriketsu,0000,0000,0000,,Th-Thanks...
+Dialogue: 0,0:15:04.45,0:15:07.43,Main,Puriketsu,0000,0000,0000,,Hey, these nukazuke pickles\N go great with rice!
+Dialogue: 0,0:15:07.43,0:15:10.50,Main,Livia,0000,0000,0000,,Right? I made them myself!
+Dialogue: 0,0:15:10.50,0:15:12.72,Main,Livia,0000,0000,0000,,Now try some of the \Nfreshly fried grasshoppers!
+Dialogue: 0,0:15:12.72,0:15:13.72,Main,Puriketsu,0000,0000,0000,,Er, I...
+Dialogue: 0,0:15:14.08,0:15:16.56,Main - Top,Puriketsu,0000,0000,0000,,Man, this rice is good!
+Dialogue: 0,0:15:14.34,0:15:19.18,Main - Italics,Noa,0000,0000,0000,,This is a holy grasshopper that \NLivia-sama herself provided unto me...
+Dialogue: 0,0:15:19.50,0:15:25.02,Main - Italics,Noa,0000,0000,0000,,It would be no exaggeration to say\NI'm partaking of the body of Livia-sama.
+Dialogue: 0,0:15:33.19,0:15:38.51,Main - Italics,Noa,0000,0000,0000,,The crunch of the coating\Nand the saltiness filling my mouth...
+Dialogue: 0,0:15:38.51,0:15:42.00,Main - Italics,Noa,0000,0000,0000,,The texture isn't at all juicy\Nlike a shrimp, but rather dry.
+Dialogue: 0,0:15:42.00,0:15:43.88,Main - Italics,Noa,0000,0000,0000,,Instead of comparing it to shrimp,
+Dialogue: 0,0:15:43.88,0:15:46.53,Main - Italics,Noa,0000,0000,0000,,it's much like the flavor\Nof dried sakura shrimp.
+Dialogue: 0,0:15:47.05,0:15:50.50,Main - Italics,Noa,0000,0000,0000,,Competing against shrimp tempura, \Nthe shrimp tempura would win, hands down.
+Dialogue: 0,0:15:50.50,0:15:52.66,Main - Italics,Noa,0000,0000,0000,,But the hint of bitterness\Nwould go well with sake,
+Dialogue: 1,0:15:52.66,0:15:58.69,Main - Italics,Noa,0000,0000,0000,,and I could maybe see one out of fifty rather\Nunique individuals preferring this to shrimp.
+Dialogue: 0,0:15:52.97,0:15:58.68,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs18\shad0\pos(404,31.333)\c&H4C85A4&\3c&H8CD6EF&\b1}We have grasshopper tempura.
+Dialogue: 0,0:15:52.97,0:15:58.68,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs14\shad0\c&HD4F4FE&\3c&HA3E3FA&\b1\frz10.88\pos(440,160)}A delicacy
+Dialogue: 0,0:15:52.97,0:15:58.68,Main,Sign,0000,0000,0000,,{\fnComic Sans MS\fs14\shad0\c&H4C85A4&\3c&H8EFFFD&\b1\frz12.6\pos(462.666,224.666)}We only take cash!
+Dialogue: 0,0:16:01.89,0:16:03.13,Main,Livia,0000,0000,0000,,What do you think?
+Dialogue: 0,0:16:03.13,0:16:05.35,Main,Noa,0000,0000,0000,,Yes, it's quite delicious.
+Dialogue: 0,0:16:05.35,0:16:10.34,Main,Noa,0000,0000,0000,,It would be no exaggeration to say this\N is the most exquisite thing I've ever eaten.
+Dialogue: 0,0:16:10.34,0:16:11.24,Main,Puriketsu,0000,0000,0000,,Uh...
+Dialogue: 0,0:16:11.59,0:16:14.65,Main,Livia,0000,0000,0000,,I'm very happy to hear \Nthat you like it so much.
+Dialogue: 0,0:16:14.65,0:16:19.76,Main,Livia,0000,0000,0000,,If I hadn't encountered grasshoppers,\N my hungry homeless life
+Dialogue: 0,0:16:19.76,0:16:21.94,Main,Livia,0000,0000,0000,,just may have broken me.
+Dialogue: 0,0:16:21.94,0:16:26.06,Main,Livia,0000,0000,0000,,Honestly, I'd say that \Ngrasshoppers were my savior.
+Dialogue: 0,0:16:26.06,0:16:30.05,Main,Noa,0000,0000,0000,,Unbelievable. I had no idea that \Ngrasshoppers were so special.
+Dialogue: 0,0:16:30.60,0:16:34.59,Main,Noa,0000,0000,0000,,Livia-sama, why don't we \Nhave your divine statue
+Dialogue: 0,0:16:34.59,0:16:37.11,Main,Noa,0000,0000,0000,,that we're making hold a grasshopper?
+Dialogue: 0,0:16:37.11,0:16:41.90,Main,Livia,0000,0000,0000,,That would be wonderful! I want everyone \Nto find out how amazing grasshoppers are.
+Dialogue: 0,0:16:42.19,0:16:46.87,Main,Noa,0000,0000,0000,,Are there any other items that \Nyou think would represent you?
+Dialogue: 0,0:16:46.87,0:16:50.95,Main,Livia,0000,0000,0000,,Hmm, I wonder...\NWell, how about a basketball?
+Dialogue: 0,0:16:51.37,0:16:55.54,Main,Livia,0000,0000,0000,,I had so much fun playing basketball with \NSaito-dono and the others back at the clan.
+Dialogue: 0,0:16:55.54,0:16:58.79,Main,Noa,0000,0000,0000,,Very well. Then I shall have our statue of you
+Dialogue: 0,0:16:58.79,0:17:01.99,Main,Noa,0000,0000,0000,,holding a grasshopper and a basketball.
+Dialogue: 0,0:17:01.99,0:17:04.83,Main,Livia,0000,0000,0000,,That sounds just fine to me.
+Dialogue: 0,0:17:05.36,0:17:07.07,Main,Noa,0000,0000,0000,,These grasshoppers are divine.
+Dialogue: 0,0:17:07.07,0:17:08.78,Main,Noa,0000,0000,0000,,They pair nicely with rice.
+Dialogue: 0,0:17:08.78,0:17:10.09,Main,Livia,0000,0000,0000,,Don't they?
+Dialogue: 0,0:17:11.89,0:17:14.11,Main,Livia,0000,0000,0000,,Mm, yes, they really are scrumptious.
+Dialogue: 0,0:17:14.11,0:17:19.34,Main,Livia,0000,0000,0000,,But I must say, I vastly prefer \Nthe shrimp tempura we had for lunch.
+Dialogue: 0,0:17:19.34,0:17:20.14,Main,Noa,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:20.72,0:17:25.22,Main,Puriketsu,0000,0000,0000,,Livia-chan's totally right! \NThese pickles are wicked awesome!
+Dialogue: 0,0:17:25.22,0:17:27.63,Main,Livia,0000,0000,0000,,Wow, you cleaned your plate!
+Dialogue: 0,0:17:27.98,0:17:32.21,Main,Livia,0000,0000,0000,,I have plenty more grasshoppers, \Nso please, eat as many as you'd like.
+Dialogue: 0,0:17:49.61,0:17:51.47,Main,Noa,0000,0000,0000,,No!
+Dialogue: 0,0:17:52.54,0:17:53.72,Main,Livia,0000,0000,0000,,Stop that at once!
+Dialogue: 0,0:17:55.54,0:17:56.93,Main,Noa,0000,0000,0000,,Livia-sama?!
+Dialogue: 0,0:17:56.93,0:17:58.64,Main,Livia,0000,0000,0000,,My name is not Livia!
+Dialogue: 0,0:17:58.64,0:17:59.24,Main,Livia,0000,0000,0000,,Hup!
+Dialogue: 0,0:17:59.66,0:18:01.40,Main,Livia,0000,0000,0000,,My name is...
+Dialogue: 0,0:18:02.20,0:18:06.65,Main,Livia,0000,0000,0000,,Grasshopper the Savior!
+Dialogue: 0,0:18:10.71,0:18:13.35,Main,Noa,0000,0000,0000,,O-O great savior!
+Dialogue: 0,0:18:17.32,0:18:19.03,Main,Sign,0000,0000,0000,,{\shad0\fnArial\b1\fs20\pos(320,56.667)\c&H0B0F0C&\3c&HEDF3EF&}Grasshopper the Savior
+Dialogue: 0,0:18:18.18,0:18:20.98,Main,Noa,0000,0000,0000,,How about this for our band name?
+Dialogue: 0,0:18:19.03,0:18:20.99,Main,Sign,0000,0000,0000,,{\shad0\fnArial\b1\fs10\c&H0B0F0C&\3c&HEDF3EF&\pos(321.333,40)}Grasshopper the Savior
+Dialogue: 0,0:18:21.36,0:18:23.50,Main,Puriketsu,0000,0000,0000,,Fine by me, I guess.
+Dialogue: 0,0:18:23.50,0:18:25.45,Main,Livia,0000,0000,0000,,I'm also fine with it...
+Dialogue: 0,0:18:25.85,0:18:26.77,Main,Livia,0000,0000,0000,,But why?
+Dialogue: 0,0:18:27.29,0:18:30.19,Main,Noa,0000,0000,0000,,It came to me in a dream.
+Dialogue: 0,0:18:28.62,0:18:31.54,Main,Sign,0000,0000,0000,,{\fad(1,890)\shad0\fnArial\b1\fs20\pos(320,56.667)\c&H0B0F0C&\3c&HEDF3EF&}Grasshopper the Savior
+Dialogue: 0,0:18:32.59,0:18:37.88,Main,Sign,0000,0000,0000,,{\fad(440,700)\bord3\fnCourier New\an9\b1\shad0\fs16\pos(605.686,75.107)}#The{\c&HC4ED38&}Princess{\c&HFFFFFF&}andAge
+Dialogue: 0,0:18:34.13,0:18:35.41,Main,Sosuke,0000,0000,0000,,Sara.
+Dialogue: 0,0:18:35.75,0:18:38.63,Main,Sosuke,0000,0000,0000,,Do you happen to know your birthday?
+Dialogue: 0,0:18:38.63,0:18:42.72,Main,Sara,0000,0000,0000,,The fourteenth day of the fifth month of the \N427th year of the imperial calendar.
+Dialogue: 0,0:18:43.35,0:18:46.30,Main,Sosuke,0000,0000,0000,,And what would that be in AD?
+Dialogue: 0,0:18:46.30,0:18:50.01,Main,Sara,0000,0000,0000,,Hmm... Wait a moment as \NI do some calculations.
+Dialogue: 0,0:18:50.01,0:18:57.78,Main,Sara,0000,0000,0000,,Let's see. Nobunaga-sama was born in 1534 AD,\Nso the first year of our calendar would be...
+Dialogue: 0,0:18:57.78,0:19:01.72,Main,Sara,0000,0000,0000,,Okay, now to convert that\Nto this world's calendar...
+Dialogue: 0,0:19:01.72,0:19:03.11,Main,Sara,0000,0000,0000,,I've got it!
+Dialogue: 0,0:19:03.40,0:19:06.65,Main,Sosuke,0000,0000,0000,,July 6th, 2012?
+Dialogue: 0,0:19:06.65,0:19:09.95,Main,Sosuke,0000,0000,0000,,Wait, didn't you say you were thirteen?
+Dialogue: 0,0:19:09.95,0:19:10.81,Main,Sara,0000,0000,0000,,Indeed.
+Dialogue: 0,0:19:10.81,0:19:13.14,Main,Sosuke,0000,0000,0000,,Then isn't this a year off?
+Dialogue: 0,0:19:13.14,0:19:17.84,Main,Sosuke,0000,0000,0000,,If that's your birthday,\Nyou'd be twelve this year.
+Dialogue: 0,0:19:17.84,0:19:19.30,Main,Sara,0000,0000,0000,,Hmm...
+Dialogue: 0,0:19:19.30,0:19:20.17,Main,Sara,0000,0000,0000,,Oh!
+Dialogue: 0,0:19:20.17,0:19:21.97,Main,Sosuke,0000,0000,0000,,So you were wrong?
+Dialogue: 0,0:19:21.97,0:19:25.86,Main,Sara,0000,0000,0000,,No. In my world, we start counting\Nyour age at one when you're born,
+Dialogue: 0,0:19:25.86,0:19:29.13,Main,Sara,0000,0000,0000,,then add another year on the \Nfirst day of every lunar year.
+Dialogue: 0,0:19:29.13,0:19:31.60,Main,Sosuke,0000,0000,0000,,Oh, like the way we did it in old times.
+Dialogue: 0,0:19:31.60,0:19:34.47,Main,Sosuke,0000,0000,0000,,Nowadays in Japan,\Nyou start at zero when you're born,
+Dialogue: 0,0:19:34.47,0:19:37.88,Main,Sosuke,0000,0000,0000,,and you age up a year when you hit\N your birthday like in the West.
+Dialogue: 0,0:19:37.88,0:19:39.15,Main,Sara,0000,0000,0000,,I see.
+Dialogue: 0,0:19:40.11,0:19:42.54,Main,Sosuke,0000,0000,0000,,So, something unexpected just happened...
+Dialogue: 0,0:19:43.17,0:19:44.24,Main,Sara,0000,0000,0000,,Hmm?
+Dialogue: 0,0:19:44.55,0:19:46.93,Main,Sosuke,0000,0000,0000,,This means that you'll be going
+Dialogue: 0,0:19:46.93,0:19:49.58,Main,Sosuke,0000,0000,0000,,to elementary school rather than junior high.
+Dialogue: 0,0:19:51.06,0:19:52.07,Main,Sara,0000,0000,0000,,Oh dear.
+Dialogue: 0,0:19:56.75,0:20:00.69,Main - Italics,Sosuke,0000,0000,0000,,Despite that hiccup right before\Nwe pulled the trigger on our plan,
+Dialogue: 0,0:20:00.69,0:20:03.64,Main - Italics,Sosuke,0000,0000,0000,,getting her family register was a breeze.
+Dialogue: 0,0:20:03.64,0:20:05.89,Main - Italics,Sosuke,0000,0000,0000,,All the necessary documents were flawless,
+Dialogue: 0,0:20:05.89,0:20:09.14,Main - Italics,Sosuke,0000,0000,0000,,and her birth certificate \Nwas accepted without issue.
+Dialogue: 0,0:20:10.10,0:20:14.69,Main,Sign,0000,0000,0000,,{\an8\fnTimes New Roman\shad0\pos(321.333,111.333)\c&H000000&\3c&HF4F9F8&\b1}Sara Kusanagi
+Dialogue: 0,0:20:10.36,0:20:14.42,Main - Italics,Sosuke,0000,0000,0000,,And so the seventh princess of \Nthe Ofim Empire, Sara da Odin,
+Dialogue: 0,0:20:14.42,0:20:18.78,Main - Italics,Sosuke,0000,0000,0000,,officially became the daughter of a \NJapanese man named Sosuke Kusanagi,
+Dialogue: 1,0:20:18.78,0:20:21.40,Main - Italics,Sosuke,0000,0000,0000,,and was henceforth \Nlegally known as Sara Kusanagi.
+Dialogue: 0,0:20:20.57,0:20:23.24,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\fad(230,1)\c&HD8F677&\pos(320.303,278.546)}Sara Kusanagi
+Dialogue: 0,0:20:20.57,0:20:23.24,Main,Sign,0000,0000,0000,,{\fnCourier New\b1\shad0\bord1\an8\fad(230,1)\c&HD8F677&\pos(532.97,177.212)}Grade Schooler
+Dialogue: 0,0:20:25.91,0:20:27.49,Main,Sara,0000,0000,0000,,All right, let's go.
+Dialogue: 0,0:20:27.49,0:20:28.14,Main,Sosuke,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:28.14,0:20:30.05,Main,Kusanagi,0000,0000,0000,,Yes, let's go.
+Dialogue: 0,0:20:33.77,0:20:36.27,Main,Sosuke,0000,0000,0000,,Why are you tagging along, too?
+Dialogue: 0,0:20:36.27,0:20:39.95,Main,Kusanagi,0000,0000,0000,,Why wouldn't a grandfather walk his precious\N granddaughter to school on her first day?
+Dialogue: 0,0:20:40.20,0:20:44.47,Main,Sosuke,0000,0000,0000,,I mean, some might see them off,\Nbut most wouldn't go with them.
+Dialogue: 0,0:20:44.47,0:20:46.85,Main,Kusanagi,0000,0000,0000,,It's just to the gate, so chill.
+Dialogue: 0,0:20:46.85,0:20:50.99,Main,Kusanagi,0000,0000,0000,,Besides, need I remind you \Nwho bought Sara-chan's backpack?
+Dialogue: 0,0:20:51.97,0:20:53.17,Flashback,Sosuke,0000,0000,0000,,That's {\i1}steep{\i0}!
+Dialogue: 0,0:20:53.17,0:20:55.12,Flashback,Sosuke,0000,0000,0000,,You could be a damn PS5!
+Dialogue: 0,0:20:55.12,0:20:58.33,Flashback,Kusanagi,0000,0000,0000,,Sara-chan, your grandpa will \Nbuy you whatever you'd like.
+Dialogue: 0,0:20:58.33,0:21:02.54,Flashback,Kusanagi,0000,0000,0000,,You don't need to worry about the price \Nat all. What color would you like?
+Dialogue: 0,0:21:03.97,0:21:06.73,Flashback,Sara,0000,0000,0000,,I want the same kind that Conan-kun has!
+Dialogue: 0,0:21:06.73,0:21:10.65,Flashback,Kusanagi,0000,0000,0000,,I see! I guess you're going to be \Na great detective in the future!
+Dialogue: 0,0:21:13.32,0:21:15.16,Main,Sara,0000,0000,0000,,Oh, it's fine!
+Dialogue: 0,0:21:16.12,0:21:20.76,Main,Sara,0000,0000,0000,,I'm quite happy to be walking to school \Nwith both of you, Sosuke and Grandpa!
+Dialogue: 0,0:21:20.76,0:21:24.26,Main,Kusanagi,0000,0000,0000,,Yes, indeed. You're such\N a good girl, Sara-chan.
+Dialogue: 0,0:21:27.43,0:21:30.67,Main,Sara,0000,0000,0000,,Sosuke! If you don't hurry up, \NI'm going to leave you behind!
+Dialogue: 0,0:21:34.13,0:21:34.91,Main,Sosuke,0000,0000,0000,,Coming.
+Dialogue: 0,0:23:07.53,0:23:12.03,Main,Sign,0000,0000,0000,,{\fnArial\b1\fs14\shad0\c&H224453&\3c&H9EDBEA&\pos(319.6,96.133)\4c&H55DFEF&}I hope Yuna can have fun at her new school.\N-Mami Naganawa
+Dialogue: 0,0:23:12.03,0:23:15.49,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\fs8\shad0\b1\pos(122,200.666)\c&H000000&\3c&HA9AABA&}Gifu Municipal\NSawara Middle School
+Dialogue: 0,0:23:12.12,0:23:15.49,Main,Sign,0000,0000,0000,,{\fad(470,1)\fnArial\b1\fs18\shad0\blur2\pos(320,311)\3c&H3C3C3C&}Sawara Middle
+Dialogue: 0,0:23:13.32,0:23:17.45,Main - Top,Female Teacher,0000,0000,0000,,This is Yuna Naganawa-san, \Nwho'll be joining us starting today.
+Dialogue: 0,0:23:15.49,0:23:18.71,Main,Sign,0000,0000,0000,,{\an6\shad0\fnArial\b1\bord0\fs17\c&HBDBEA5&\pos(618.666,130)}Yuna\NNaganawa
+Dialogue: 0,0:23:17.94,0:23:20.67,Main,Female Teacher,0000,0000,0000,,Naganawa-san, please introduce yourself.
+Dialogue: 0,0:23:21.54,0:23:27.51,Main,Sign,0000,0000,0000,,{\pos(315.333,200.667)\fnARial\b1\bord0\fs16\shad0\frz350.8}Sara
+Dialogue: 0,0:23:21.54,0:23:27.51,Main,Sign,0000,0000,0000,,{\fnARial\bord0\fs12\shad0\frz350.2\pos(302.667,250.667)}In call
+Dialogue: 0,0:23:21.85,0:23:24.95,Flashback - Italics,Sara,0000,0000,0000,,By the way, apparently, I'm actually twelve.
+Dialogue: 0,0:23:24.95,0:23:27.52,Flashback - Italics,Sara,0000,0000,0000,,I'm now going to an elementary school.
+Dialogue: 0,0:23:27.52,0:23:28.56,Flashback,Yuna,0000,0000,0000,,What?
+Dialogue: 0,0:23:33.76,0:23:35.21,Main,Female Teacher,0000,0000,0000,,Naganawa-san?
+Dialogue: 0,0:23:38.89,0:23:39.86,Main,Yuna,0000,0000,0000,,How...
+Dialogue: 0,0:23:40.51,0:23:41.39,Main,Female Teacher,0000,0000,0000,,How?
+Dialogue: 0,0:23:43.12,0:23:46.02,Main,Yuna,0000,0000,0000,,H-How...
+Dialogue: 1,0:23:46.76,0:23:53.03,Main,Yuna,0000,0000,0000,,How dare you deceive me like this?!
+Dialogue: 0,0:23:52.07,0:23:55.03,Main,Sign,0000,0000,0000,,{\fad(440,1)\bord3\fnCourier New\an3\b1\shad0\fs16\pos(604.353,287.774)}#The{\c&H8570D3&}Loner{\c&HFFFFFF&}MiddleSchooler
+Dialogue: 0,0:23:55.03,0:24:10.04,Main,Sign,0000,0000,0000,,{\bord3\fnCourier New\b1\shad0\fs16\pos(538.91,290.364)}#Next Time
+Dialogue: 0,0:23:55.52,0:24:00.74,Main - Top,Sara,0000,0000,0000,,I have successfully spent my day as a \Ncompletely normal grade school student.
+Dialogue: 0,0:24:00.74,0:24:02.04,Main - Top,Sosuke,0000,0000,0000,,Did you make any friends?
+Dialogue: 0,0:24:02.04,0:24:07.49,Main - Top,Sara,0000,0000,0000,,Indeed! I believe I have made four \Nboyfriends and three retainers!
+Dialogue: 0,0:24:07.49,0:24:09.72,Main - Top,Sosuke,0000,0000,0000,,You sure nothing happened?
+
+ 
